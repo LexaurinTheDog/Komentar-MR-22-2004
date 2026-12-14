@@ -435,9 +435,9 @@ Verbum „rozhoduje se" v § 6 nelze chápat jen formalisticky. NSS i Ústavní 
 
 #### Judikatura k materiálnímu výkladu
 
-Klíčovou judikaturou je nález **Pl. ÚS 35/06 — Jirkov** (publ. č. 287/2008 Sb.), v němž Ústavní soud zrušil dosavadní příliš restriktivní úpravu předmětu referenda. ÚS dovodil, že místní referendum je **specifickým způsobem výkonu samosprávy** a jeho restriktivní výklad odporuje ústavně zakotvenému právu občanů podílet se na správě veřejných věcí přímo (čl. 21 odst. 1 Listiny). V nálezu zaznívá fundamentální zásada: **v pochybnostech o předmětu referenda je třeba dát přednost interpretaci, která umožní jeho konání** (princip *in dubio pro referendo*).
+Místní referendum je **specifickým způsobem výkonu samosprávy** a jeho restriktivní výklad odporuje ústavně zakotvenému právu občanů podílet se na správě veřejných věcí přímo (čl. 21 odst. 1 Listiny). Uplatní se proto zásada: **v pochybnostech o předmětu referenda je třeba dát přednost interpretaci, která umožní jeho konání** (princip *in dubio pro referendo*).
 
-NSS tuto zásadu konkretizoval v sérii rozhodnutí (např. Ars 4/2013, Ars 7/2016, Ars 1/2019). Současný judikatorní stav lze shrnout takto:
+NSS tuto zásadu konkretizoval v sérii rozhodnutí (např. Ars 1/2012-26, Ars 2/2012-43, Ars 1/2019-38). Současný judikatorní stav lze shrnout takto:
 
 1. Referendum nemusí být **samovykonatelné** — postačí, vede-li k zavázání orgánů obce.
 2. Otázka nemusí být formulována absolutně určitě — postačí, je-li dostatečně srozumitelná pro průměrného oprávněného hlasujícího.
@@ -453,7 +453,7 @@ NSS tuto zásadu konkretizoval v sérii rozhodnutí (např. Ars 4/2013, Ars 7/20
 - *Komentované ustanovení:* § 6 ZMR — referendum jen o věcech samostatné působnosti obce.
 - *Související ustanovení téhož zákona:* § 7 písm. d) (rozpor s předpisy), § 7 písm. e) (věci řešené ve zvláštním řízení), § 49 (závaznost pro orgány), § 58 odst. 1 písm. b) a c) (neplatnost při konání mimo samostatnou působnost).
 - *Související předpisy:* § 35 zákona č. 128/2000 Sb. (samostatná působnost); stavební zákon (územní řízení = přenesená působnost/zvláštní řízení).
-- *Judikatura:* Pl. ÚS 35/06 (Jirkov) — princip in dubio pro referendo; série NSS (Ars 4/2013, Ars 7/2016, Ars 1/2019) — referendum nemusí být samovykonatelné, postačí zavázání orgánů; o konkrétním záměru ve stavebním řízení referendum konat nelze.
+- *Judikatura:* NSS Ars 1/2019-38 — referendum nemusí být samovykonatelné, u konzultativní otázky postačí zavázání orgánů obce prosazovat názor občanů; NSS Ars 1/2012-26 — konání referenda samo o sobě nebrání, že věc je předmětem správního řízení v přenesené působnosti.
 
 **4. Subsumpce.** Varianta A směřuje k „povolení" záměru, o němž se rozhoduje ve stavebním/územním řízení v přenesené působnosti → mimo § 6 a navíc kolize s § 7 písm. e). Varianta B směřuje k politickému postoji obce a k závazku jejích orgánů jednat v mezích jejich kompetence (vyjádření obce v řízení, územní plánování) → spadá do samostatné působnosti.
 
@@ -676,8 +676,7 @@ Při výpočtu kvóra je třeba vycházet z § 55 ZMR — **počet oprávněnýc
 V praxi vznikají spory typicky o tyto otázky:
 
 - **Platnost jednotlivých podpisů** — viz § 11 (povinné náležitosti podpisového archu); chybějící údaj (datum narození, adresa) nebo neplatný údaj (neexistující adresa, podpis osoby, která není oprávněnou osobou) vede k vyřazení podpisu. NSS judikoval, že drobné formální vady nemohou vést k vyřazení podpisu, pokud lze identitu podporovatele jednoznačně určit (typicky chybí ulice, ale je uveden dům a obec; chybí přesné datum narození, ale je uveden rok atd.).
-- **Stáří podpisů** — zákon výslovně nestanoví maximální „stáří" podpisu před podáním návrhu; doktrína a praxe však pracují s tím, že podpisy musí pocházet z období, kdy je již formulována konkrétní otázka, tj. od okamžiku, kdy přípravný výbor zveřejnil podpisové archy. NSS přitom v Ars 4/2013 dovodil, že **rozhodnutí o platnosti referenda** je třeba posuzovat k okamžiku **podání návrhu**, ne k okamžiku konání referenda.
-- **Změna velikostní kategorie** — pokud obec během sběru podpisů přejde z jedné velikostní kategorie do druhé (např. přibyde nad 3 000 obyvatel), je třeba dodržet kvórum platné k okamžiku podání návrhu, nikoli k okamžiku zahájení sběru.
+- **Stáří podpisů** — zákon výslovně nestanoví maximální „stáří" podpisu před podáním návrhu; doktrína a praxe však pracují s tím, že podpisy musí pocházet z období, kdy je již formulována konkrétní otázka, tj. od okamžiku, kdy přípravný výbor zveřejnil podpisové archy.- **Změna velikostní kategorie** — pokud obec během sběru podpisů přejde z jedné velikostní kategorie do druhé (např. přibyde nad 3 000 obyvatel), je třeba dodržet kvórum platné k okamžiku podání návrhu, nikoli k okamžiku zahájení sběru.
 
 #### Otázka „ano/ne" (odst. 3)
 
@@ -688,7 +687,7 @@ Otázka musí být formulována binárně. Tento požadavek má:
 
 Praxe NSS dovodila řadu **materiálních požadavků** na otázku:
 
-1. **Jednoznačnost** — otázka musí být jasná, aby hlasující věděl, o čem rozhoduje (Ars 4/2013, IV. ÚS 1403/09).
+1. **Jednoznačnost** — otázka musí být jasná, aby hlasující věděl, o čem rozhoduje; posuzuje se pohledem běžného hlasujícího občana (Ars 2/2012-43).
 2. **Neutralita** — nesmí obsahovat hodnotící či emotivní výrazy směřující voliče k jedné z odpovědí (např. „má obec povolit zničení parku?" je sugestivně negativní).
 3. **Realizovatelnost** — odpověď „ano" musí být uskutečnitelná v rámci kompetencí orgánů obce (jinak by referendum bylo zbytečné a též by mohlo být v rozporu s § 7 písm. d) — rozpor s právními předpisy).
 4. **Konkrétnost vs. obecnost** — otázka nesmí být příliš vágní („má obec dělat dobré věci?"), ale ani přespříliš detailní s technickými parametry, které hlasující nemůže odpovědně posoudit.
@@ -707,7 +706,7 @@ V některých případech může referendum obsahovat **více otázek najednou**
 - *Komentované ustanovení:* § 8 odst. 2 (klouzavé podpisové kvórum) a § 8 odst. 3 (otázka „ano/ne").
 - *Související ustanovení téhož zákona:* § 11 (náležitosti podpisového archu a údajů), § 12 odst. 2 (výzva k odstranění vad), § 55 (počet oprávněných osob k 1. 1.).
 - *Související předpisy:* § 4 zákona č. 491/2001 Sb. (oprávněná osoba); evidence obyvatel (zákon č. 133/2000 Sb.) pro ověření identity.
-- *Judikatura:* Ars 4/2013 (platnost se posuzuje k okamžiku podání návrhu; drobné vady nevedou k vyřazení, lze-li osobu jednoznačně identifikovat), IV. ÚS 1403/09 (požadavek jednoznačnosti otázky).
+- *Judikatura:* IV. ÚS 1403/09 (splnění podmínek vyhlášení referenda se posuzuje ke dni rozhodování zastupitelstva, resp. krajského soudu); Ars 2/2012-43 (jednoznačnost otázky z pohledu běžného hlasujícího).
 
 **4. Subsumpce.** (i) Chybí-li jen rok navíc či číslo popisné, ale identita je v evidenci jednoznačně určitelná, podpis se nevyřazuje → vyřazení bylo nesprávné. (ii) Otázka spojuje dvě samostatná témata spojkou „a zároveň" → hlasující pro nemocnici, ale proti areálu nemůže vyjádřit vůli → nesplňuje § 8 odst. 3 (kombinovaná, nejednoznačná).
 
@@ -881,7 +880,7 @@ Pro určení území má klíčový význam, že podpisové kvórum (§ 8 odst. 
 - **náklady na realizaci přijatého rozhodnutí** — tj. odhad nákladů na realizaci toho, co by se dělalo, pokud by referendum dopadlo „ano" (typicky odhad investičních nákladů na stavbu, demolici, opatření, dotaci atd.);
 - **způsob úhrady** — typicky z rozpočtu obce nebo z dotačních zdrojů.
 
-NSS opakovaně judikoval, že odhad nákladů nemusí být dokonalý ani vědecky podložený — postačí, je-li to **odhad v dobré víře** (např. Ars 4/2013, Ars 1/2019). Pokud by však zastupitelstvo s odhadem zásadně nesouhlasilo, není to důvod pro odmítnutí návrhu — jde o informativní údaj pro občany.
+Odhad nákladů nemusí být dokonalý ani vědecky podložený — postačí, je-li to **odhad v dobré víře**. Pokud by však zastupitelstvo s odhadem zásadně nesouhlasilo, není to důvod pro odmítnutí návrhu — jde o informativní údaj pro občany.
 
 **Písm. e) — označení zmocněnce** — viz výklad k § 9 odst. 3.
 
@@ -911,7 +910,6 @@ V praxi se listina skládá z desítek až stovek archů; každý arch obsahuje 
 - *Komentované ustanovení:* § 10 odst. 1 (šest obligatorních náležitostí), zejména písm. d) (odhad nákladů a způsob úhrady), a odst. 2 (podpisová listina jako součást návrhu).
 - *Související ustanovení téhož zákona:* § 11 (podpisová listina), § 12 odst. 2 (výzva k odstranění vad), § 13 odst. 1 (materiální přezkum zastupitelstvem).
 - *Související předpisy:* § 9 zákona č. 250/2000 Sb., o rozpočtových pravidlech územních rozpočtů (rozpočtová kázeň, kontext nákladů).
-- *Judikatura:* Ars 4/2013, Ars 1/2019 — odhad nákladů nemusí být dokonalý ani vědecky podložený, postačí odhad v dobré víře; nesouhlas zastupitelstva s odhadem není důvodem k odmítnutí návrhu.
 
 **4. Subsumpce.** Náležitost písm. d) zahrnuje jak odhad nákladů, tak způsob úhrady. Pouhá věta o úhradě z rozpočtu obce sice obsahuje způsob úhrady, ale postrádá vlastní odhad výše → formálně chybí část náležitosti. Kvalita (přesnost) odhadu však není podmínkou; vada spočívá jen v absenci jakéhokoli odhadu částky.
 
@@ -1004,7 +1002,6 @@ Toto pravidlo se v praxi striktně vykládá — vystavení archů na úřední 
 - *Komentované ustanovení:* § 11 odst. 1 (náležitosti každého archu, vč. doslovného poučení dle písm. d)), odst. 2 (údaje podporovatele), odst. 3 (zákaz vystavování v úřadech).
 - *Související ustanovení téhož zákona:* § 10 odst. 2 (podpisová listina jako součást návrhu), § 12 odst. 2 (výzva k odstranění vad), § 8 odst. 2 (kvórum).
 - *Související předpisy:* § 56 ZMR (přestupky, na něž poučení odkazuje).
-- *Judikatura:* nosný závěr, že náležitosti se vyžadují u každého archu jednotlivě; současně drobné vady, které nezpochybňují identitu podporovatele, nevedou k vyřazení (Ars 4/2013).
 
 **4. Subsumpce.** Archy bez plné hlavičky nesplňují § 11 odst. 1 samostatně (každý arch musí mít náležitosti) → podpisy z nich nelze započíst. Archy s neúplným poučením dle písm. d) nesplňují požadavek doslovného znění → rovněž vada archu, dotčené podpisy se nezapočítají, dokud není vada odstraněna.
 
@@ -4601,7 +4598,7 @@ Procesní úpravu obsahuje **§ 91a SŘS**:
 - *Komentované ustanovení:* § 57 odst. 1 písm. b) (ochrana při nerozhodnutí nebo rozhodnutí nevyhlásit referendum), odst. 2 písm. b) (lhůta 20 dnů od jednání zastupitelstva), odst. 3 (rozhodnutí soudu nahrazuje rozhodnutí zastupitelstva); odst. 1 písm. a) a odst. 2 písm. a) (nesouhlas s výzvou, lhůta 10 dnů).
 - *Související ustanovení téhož zákona:* § 13 (rozhodnutí zastupitelstva), § 6, § 7 (přípustnost), § 9 odst. 2 písm. c) (aktivní legitimace výboru), § 65 ZMR/§ 91a SŘS.
 - *Související předpisy:* § 91a SŘS (řízení, 30denní lhůta soudu, bez nařízení jednání); zákon č. 252/2015 Sb. (přípustnost kasační stížnosti).
-- *Judikatura:* Pl. ÚS 35/06 (Jirkov), Ars 4/2013, Ars 1/2019 — in dubio pro referendo; soud přezkoumává přípustnost materiálně.
+- *Judikatura:* Ars 1/2012-26, Ars 1/2019-38 — in dubio pro referendo; soud přezkoumává přípustnost materiálně.
 
 **4. Subsumpce.** Zastupitelstvo rozhodlo nevyhlásit referendum (§ 13 odst. 1 písm. b)) → výbor je aktivně legitimován k návrhu dle § 57 odst. 1 písm. b). Lhůta je 20 dnů od jednání zastupitelstva (odst. 2 písm. b)); uplynulo 12 dnů → návrh lze ještě podat. Soud přezkoumá přípustnost otázky materiálně; vyhoví-li, jeho rozhodnutí nahradí rozhodnutí zastupitelstva (odst. 3).
 
@@ -5248,7 +5245,7 @@ Zákon č. 22/2004 Sb., o místním referendu, představuje **funkční, byť st
 - **Vázanost orgánů obce** podle § 49 ZMR s mechanismy vynucení (§ 89 ZoO, § 92 ZHMP) zajišťuje materiální závaznost výsledku.
 - **Mezery** zůstávají v oblasti transparentnosti financování kampaně, elektronického podpisu, korespondenčního hlasování, ochrany před chytrou manipulací s otázkami.
 
-Klíčovým interpretačním pilířem zůstává **nález Pl. ÚS 35/06 (Jirkov)** — zásada *in dubio pro referendo* — která uznává ústavní rozměr práva občanů podílet se na správě obecních věcí přímo (čl. 21 odst. 1 Listiny).
+Klíčovým interpretačním pilířem zůstává zásada *in dubio pro referendo*, která uznává ústavní rozměr práva občanů podílet se na správě obecních věcí přímo (čl. 21 odst. 1 Listiny).
 
 Souvislosti s krajským referendem (zákon č. 118/2010 Sb.) a celostátním referendem (zákon č. 38/2023 Sb.) ukazují, že ČR má dnes **třístupňový systém přímé demokracie**, přičemž místní referendum zůstává nejvyužívanějším a nejpružnějším institutem.
 

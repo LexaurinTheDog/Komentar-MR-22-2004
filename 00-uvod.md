@@ -12,7 +12,7 @@ Krajská obdoba — zákon č. 118/2010 Sb., o krajském referendu — vznikla o
 
 Předmět místního referenda je vymezen v § 6 ZMR taxativně **negativně-pozitivně**: rozhoduje se v něm o věcech, které **patří do samostatné působnosti obce** nebo statutárního města. Co je samostatnou působností obce, vymezuje § 35 zákona č. 128/2000 Sb., o obcích (obecní zřízení), a § 16 a § 18 zákona č. 131/2000 Sb., o hlavním městě Praze. Samostatnou působností je zjednodušeně řečeno vše, co se obce a jejích občanů týká a co zákon výslovně nesvěřil přenesené působnosti (tj. státní správě vykonávané obcí jako úřadem).
 
-Z předmětu referenda jsou v § 7 ZMR **taxativně** vyňaty určité kategorie věcí — typicky takové, kde by referendum kolidovalo s jinou ústavně chráněnou hodnotou (rozpočet, daňová suverenita zastupitelstva, dělba moci uvnitř obce, výsadní postavení zastupitelstva při tvorbě obecně závazných vyhlášek atd.). Tato úprava prošla významným ústavněprávním přezkumem, zejména nálezem Pl. ÚS 35/06 (tzv. **Jirkov**), v němž Ústavní soud zrušil dosavadní úpravu § 5 starého zákona o referendu jako nepřípustně restriktivní. Současné znění § 7 ZMR je výsledkem této judikatorně-legislativní korekce.
+Z předmětu referenda jsou v § 7 ZMR **taxativně** vyňaty určité kategorie věcí — typicky takové, kde by referendum kolidovalo s jinou ústavně chráněnou hodnotou (rozpočet, daňová suverenita zastupitelstva, dělba moci uvnitř obce, výsadní postavení zastupitelstva při tvorbě obecně závazných vyhlášek atd.).
 
 ## Klíčové instituty zákona
 
@@ -53,7 +53,7 @@ ZMR byl od přijetí dosud novelizován zejména:
 
 Z empirického hlediska je místní referendum **nejčastěji** využíváno přímou demokracií v ČR. Statistiky Ministerstva vnitra dokumentují, že od roku 2004 do současnosti se konalo více než tisíc místních referend, přičemž typická témata zahrnují: stavbu spaloven, výstavbu logistických hal a fotovoltaických parků, ochranu zeleně, výstavbu vrtů, územní plánování, hazard v obci, prodej obecního majetku, výstavbu kanalizace, výstavbu mateřských a základních škol, sloučení a oddělení obcí a otázky symboliky (názvy ulic, památníky).
 
-V judikatuře NSS i Ústavního soudu se ustálil přístup, že **při výkladu zákona o místním referendu má být dávána přednost interpretaci, která umožní jeho konání**, nikoli interpretaci restriktivní. Klíčovými nálezy jsou kromě již zmíněného **Pl. ÚS 35/06 (Jirkov)** zejména **Pl. ÚS 50/08** (k vázanosti zastupitelstva výsledkem referenda), **IV. ÚS 1403/09** (k materiálním nárokům na otázku) a celá řada rozhodnutí NSS (např. Ars 4/2013, Ars 7/2016, Ars 1/2019). Hodnotící linka spočívá v zásadě **in dubio pro referendo** — v pochybnostech ve prospěch konání referenda.
+V judikatuře NSS i Ústavního soudu se ustálil přístup, že **při výkladu zákona o místním referendu má být dávána přednost interpretaci, která umožní jeho konání**, nikoli interpretaci restriktivní. Klíčovými nálezy jsou zejména **III. ÚS 263/09** (k vázanosti zastupitelstva výsledkem referenda), **IV. ÚS 1403/09** (splnění podmínek vyhlášení referenda se posuzuje ke dni rozhodování zastupitelstva, resp. krajského soudu) a celá řada rozhodnutí NSS (např. Ars 1/2012-26, Ars 1/2019-38). Hodnotící linka spočívá v zásadě **in dubio pro referendo** — v pochybnostech ve prospěch konání referenda.
 
 ## Členění zákona a komentáře
 

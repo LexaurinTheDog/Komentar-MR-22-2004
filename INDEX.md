@@ -11,7 +11,6 @@
 - **Podpisové kvórum** — odstupňované 6/10/20/30 % podle velikosti obce
 - **Kvórum platnosti** — 35 % (snížené z 50 % novelou 38/2012)
 - **Kvórum závaznosti** — 25 % oprávněných voličů
-- **Pl.ÚS 35/06** — *Jirkov*
 
 ## Vazby
 [ZoO 128/2000](/home/vojtech/Komentar-ZoO-128-2000/) § 16, 118/2010 (krajské referendum), [SŘS 150/2002](/home/vojtech/Komentar-SRS-150-2002/) § 91a, [Ústava](/home/vojtech/Komentar-Ustava-Listina-1-2-1993/) Čl. 2 odst. 2.

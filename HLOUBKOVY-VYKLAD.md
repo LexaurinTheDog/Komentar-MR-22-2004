@@ -51,7 +51,6 @@ Místní rejstřík zdůrazňuje zejména tyto regulační uzly:
 - Podpisové kvórum — odstupňované 6/10/20/30 % podle velikosti obce
 - Kvórum platnosti — 35 % (snížené z 50 % novelou 38/2012)
 - Kvórum závaznosti — 25 % oprávněných voličů
-- Pl.ÚS 35/06 — Jirkov
 Zásadové nebo hodnotové uzly rozpoznané v místních dokumentech:
 - § 2 — Aktivní volební legitimace (právo hlasovat)
 - § 3 — Zásady hlasování
