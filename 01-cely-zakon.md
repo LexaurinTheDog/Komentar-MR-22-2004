@@ -554,7 +554,7 @@ Toto písmeno má **široký interpretační prostor**, protože „rozpor s pr�
 
 Toto písmeno se týká věcí, o nichž rozhodují obecní orgány v rámci **přenesené působnosti** v některém ze zvláštních řízení (správní řád, stavební řád, územní řízení, řízení o přestupcích atd.). Klíčové výklady:
 
-- **Územní plán** — schválení územního plánu jako celku je věcí **samostatné** působnosti (§ 6 odst. 5 zákona č. 183/2006 Sb., stavební zákon; nyní § 47 a násl. nového stavebního zákona č. 283/2021 Sb.), avšak procesně probíhá ve zvláštním řízení s veřejným projednáním. Judikatura NSS dovodila, že referendum o územním plánu jako celku **lze konat**, ale referendum o konkrétním stavebním záměru, který je předmětem územního či stavebního řízení, **nelze** (např. Ars 7/2014, Ars 1/2019).
+- **Územní plán** — schválení územního plánu jako celku je věcí **samostatné** působnosti (§ 6 odst. 5 zákona č. 183/2006 Sb., stavební zákon; nyní § 47 a násl. nového stavebního zákona č. 283/2021 Sb.), avšak procesně probíhá ve zvláštním řízení s veřejným projednáním. Podle judikatury NSS konání místního referenda **nemůže bránit samotná skutečnost**, že určitá věc je či bude předmětem správního řízení konaného v přenesené působnosti; výsledek referenda však nemůže nahradit posouzení záměru podle zvláštních zákonů a slouží jen ke zjištění politického názoru občanů (Ars 1/2012-26).
 - **Konkrétní investice cizího subjektu** — pokud jde o záměr třetí osoby, který se realizuje v územním nebo stavebním řízení (typicky výstavba haly soukromým investorem), je referendum o tom, „zda obec má povolit záměr X", **nepřípustné** podle písm. e). Lze však konat referendum o tom, „má obec usilovat o to, aby v lokalitě Y nebyla povolena výstavba haly?" — to je věcí samostatné působnosti a směřuje k politickému postoji obce.
 
 **Písm. f) — veřejnoprávní smlouvy o přenesené působnosti**
@@ -675,7 +675,7 @@ Při výpočtu kvóra je třeba vycházet z § 55 ZMR — **počet oprávněnýc
 
 V praxi vznikají spory typicky o tyto otázky:
 
-- **Platnost jednotlivých podpisů** — viz § 11 (povinné náležitosti podpisového archu); chybějící údaj (datum narození, adresa) nebo neplatný údaj (neexistující adresa, podpis osoby, která není oprávněnou osobou) vede k vyřazení podpisu. NSS judikoval, že drobné formální vady nemohou vést k vyřazení podpisu, pokud lze identitu podporovatele jednoznačně určit (typicky chybí ulice, ale je uveden dům a obec; chybí přesné datum narození, ale je uveden rok atd.).
+- **Platnost jednotlivých podpisů** — viz § 11 (povinné náležitosti podpisového archu); chybějící údaj (datum narození, adresa) nebo neplatný údaj (neexistující adresa, podpis osoby, která není oprávněnou osobou) vede k vyřazení podpisu. NSS judikoval, že obecní úřad si musí být naprosto jist existencí zákonného důvodu pro vyškrtnutí každého jednotlivého podpisu a tento důvod musí u každého podpisu srozumitelně specifikovat; důvodem k vyškrtnutí např. není, uvede-li podporovatel adresu svého skutečného bydliště, nachází-li se i jeho evidovaný trvalý pobyt v dané obci (Ars 4/2014-99). Lze z toho dovodit, že drobné formální nepřesnosti, při nichž lze identitu podporovatele jednoznačně určit, k vyřazení podpisu vést nemají.
 - **Stáří podpisů** — zákon výslovně nestanoví maximální „stáří" podpisu před podáním návrhu; doktrína a praxe však pracují s tím, že podpisy musí pocházet z období, kdy je již formulována konkrétní otázka, tj. od okamžiku, kdy přípravný výbor zveřejnil podpisové archy.- **Změna velikostní kategorie** — pokud obec během sběru podpisů přejde z jedné velikostní kategorie do druhé (např. přibyde nad 3 000 obyvatel), je třeba dodržet kvórum platné k okamžiku podání návrhu, nikoli k okamžiku zahájení sběru.
 
 #### Otázka „ano/ne" (odst. 3)
@@ -880,7 +880,7 @@ Pro určení území má klíčový význam, že podpisové kvórum (§ 8 odst. 
 - **náklady na realizaci přijatého rozhodnutí** — tj. odhad nákladů na realizaci toho, co by se dělalo, pokud by referendum dopadlo „ano" (typicky odhad investičních nákladů na stavbu, demolici, opatření, dotaci atd.);
 - **způsob úhrady** — typicky z rozpočtu obce nebo z dotačních zdrojů.
 
-Odhad nákladů nemusí být dokonalý ani vědecky podložený — postačí, je-li to **odhad v dobré víře**. Pokud by však zastupitelstvo s odhadem zásadně nesouhlasilo, není to důvod pro odmítnutí návrhu — jde o informativní údaj pro občany.
+Odhad nákladů nemusí být dokonalý ani vědecky podložený — postačí, je-li to **odhad v dobré víře**. Nelze požadovat, aby zahrnoval náklady nejednoznačné, hypotetické či spekulativní, o nichž přípravný výbor z racionálních důvodů předpokládá, že nevzniknou; jeho (ne)přesnost či (ne)úplnost má být předmětem kampaně před hlasováním (NSS Ars 1/2022-30, body 19–21, s odkazem na Ars 4/2015-45, bod 70). Pokud by však zastupitelstvo s odhadem zásadně nesouhlasilo, není to důvod pro odmítnutí návrhu — jde o informativní údaj pro občany.
 
 **Písm. e) — označení zmocněnce** — viz výklad k § 9 odst. 3.
 
@@ -910,6 +910,7 @@ V praxi se listina skládá z desítek až stovek archů; každý arch obsahuje 
 - *Komentované ustanovení:* § 10 odst. 1 (šest obligatorních náležitostí), zejména písm. d) (odhad nákladů a způsob úhrady), a odst. 2 (podpisová listina jako součást návrhu).
 - *Související ustanovení téhož zákona:* § 11 (podpisová listina), § 12 odst. 2 (výzva k odstranění vad), § 13 odst. 1 (materiální přezkum zastupitelstvem).
 - *Související předpisy:* § 9 zákona č. 250/2000 Sb., o rozpočtových pravidlech územních rozpočtů (rozpočtová kázeň, kontext nákladů).
+- *Judikatura:* NSS Ars 1/2022-30 (navazuje na Ars 4/2015-45, bod 70) — odhad nákladů nemusí zahrnovat náklady nejednoznačné či hypotetické; jeho (ne)přesnost je předmětem kampaně, nikoli důvodem vadnosti návrhu.
 
 **4. Subsumpce.** Náležitost písm. d) zahrnuje jak odhad nákladů, tak způsob úhrady. Pouhá věta o úhradě z rozpočtu obce sice obsahuje způsob úhrady, ale postrádá vlastní odhad výše → formálně chybí část náležitosti. Kvalita (přesnost) odhadu však není podmínkou; vada spočívá jen v absenci jakéhokoli odhadu částky.
 
@@ -919,7 +920,7 @@ V praxi se listina skládá z desítek až stovek archů; každý arch obsahuje 
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument:* „Bez přesného a reálného vyčíslení je odhad bezcenný a návrh vadný." Neutralizace: judikatura výslovně připouští odhad v dobré víře; účelem je informovat občany, ne dosáhnout rozpočtové přesnosti.
+- *Protiargument:* „Bez přesného a reálného vyčíslení je odhad bezcenný a návrh vadný." Neutralizace: judikatura NSS nevyžaduje rozpočtovou přesnost a (ne)přesnost odhadu ponechává kampani před hlasováním (Ars 1/2022-30); účelem je informovat občany, ne dosáhnout rozpočtové přesnosti.
 - *Protiargument:* zastupitelstvo může návrh odmítnout pro „nedostatečné" náklady. Neutralizace: nesouhlas s výší odhadu není zákonným důvodem nevyhlášení; materiální přezkum (§ 13) se týká přípustnosti, ne kvality odhadu.
 - *Slabé místo:* hranice mezi „chybějícím odhadem" (vada) a „nepřesným odhadem" (bez vlivu) může být sporná a vést ke zbytečným výzvám.
 
@@ -1002,6 +1003,7 @@ Toto pravidlo se v praxi striktně vykládá — vystavení archů na úřední 
 - *Komentované ustanovení:* § 11 odst. 1 (náležitosti každého archu, vč. doslovného poučení dle písm. d)), odst. 2 (údaje podporovatele), odst. 3 (zákaz vystavování v úřadech).
 - *Související ustanovení téhož zákona:* § 10 odst. 2 (podpisová listina jako součást návrhu), § 12 odst. 2 (výzva k odstranění vad), § 8 odst. 2 (kvórum).
 - *Související předpisy:* § 56 ZMR (přestupky, na něž poučení odkazuje).
+- *Judikatura:* NSS Ars 1/2017-44 — náležitosti podle § 11 odst. 1 a 2 musí mít každý podpisový arch; vícelistý arch je přípustný jen tehdy, jsou-li listy pevně spojeny již před sběrem podpisů a lze vyloučit následnou manipulaci (pak postačí náležitosti na celku).
 
 **4. Subsumpce.** Archy bez plné hlavičky nesplňují § 11 odst. 1 samostatně (každý arch musí mít náležitosti) → podpisy z nich nelze započíst. Archy s neúplným poučením dle písm. d) nesplňují požadavek doslovného znění → rovněž vada archu, dotčené podpisy se nezapočítají, dokud není vada odstraněna.
 
